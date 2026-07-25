@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AirSound Pro — Premium Wireless Earbuds eCommerce
 
 A production-ready premium eCommerce website for selling wireless earbuds, built with Next.js, TypeScript, Tailwind CSS, shadcn/ui, and Aceternity UI.
@@ -110,3 +111,7 @@ airsound-pro/
 ## License
 
 Private — All rights reserved.
+=======
+# Ecommerce-Store-in-Next-JS
+Shop premium wireless earbuds and Bluetooth earphones at Airbuds Pro. Enjoy crystal-clear sound, long battery life, fast delivery, and affordable prices with the latest audio technology.
+>>>>>>> b950492d5d42998eb9dcf94fc3c65465e3d5c198
