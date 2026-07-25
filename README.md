@@ -1,36 +1,112 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AirSound Pro — Premium Wireless Earbuds eCommerce
+
+A production-ready premium eCommerce website for selling wireless earbuds, built with Next.js, TypeScript, Tailwind CSS, shadcn/ui, and Aceternity UI.
+
+## Tech Stack
+
+- **Next.js 16** (App Router)
+- **TypeScript**
+- **Tailwind CSS v4**
+- **shadcn/ui** components
+- **Aceternity UI** animations
+- **Lucide React** icons
+- **Framer Motion** animations
+- **next-themes** dark mode
+- **Sonner** toast notifications
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 18.17 or later
+- npm
+
+### Installation
+
+```bash
+cd airsound-pro
+npm install
+```
+
+### Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Production Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+airsound-pro/
+├── src/
+│   ├── app/                    # Next.js App Router pages
+│   │   ├── page.tsx            # Home
+│   │   ├── shop/               # Shop with filters
+│   │   ├── products/[slug]/    # Product details
+│   │   ├── cart/               # Shopping cart
+│   │   ├── checkout/           # Checkout
+│   │   ├── about/              # About Us
+│   │   ├── contact/            # Contact
+│   │   ├── faq/                # FAQ
+│   │   ├── privacy/            # Privacy Policy
+│   │   ├── terms/              # Terms & Conditions
+│   │   └── shipping-returns/   # Shipping & Returns
+│   ├── components/
+│   │   ├── ui/                 # shadcn/ui components
+│   │   ├── aceternity/         # Aceternity UI animations
+│   │   ├── home/               # Home page sections
+│   │   ├── layout/             # Header, Footer
+│   │   ├── product/            # Product components
+│   │   ├── shop/               # Shop filters
+│   │   ├── cart/               # Cart components
+│   │   └── shared/             # Shared utilities
+│   ├── context/
+│   │   └── cart-context.tsx    # Cart state + localStorage
+│   ├── data/
+│   │   ├── products.ts         # 6 product catalog
+│   │   ├── reviews.ts          # Customer reviews
+│   │   └── faq.ts              # FAQ data
+│   ├── lib/
+│   │   └── utils.ts            # Utility functions
+│   └── types/
+│       └── index.ts            # TypeScript types
+├── public/
+├── next.config.ts
+├── package.json
+└── tsconfig.json
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Features
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Full shopping cart with Context API + localStorage persistence
+- Product search, filtering, and sorting
+- Dark mode toggle
+- Responsive design (mobile, tablet, desktop)
+- Toast notifications
+- Skeleton loaders
+- SEO optimized with metadata
+- 6 products with realistic pricing ($39–$99)
 
-## Deploy on Vercel
+## Products
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+| Product | Price | Compare At |
+|---------|-------|------------|
+| AirSound Pro Lite | $39.99 | $59.99 |
+| AirSound Pro X1 | $49.99 | $79.99 |
+| AirSound Pro X2 | $69.99 | $109.99 |
+| AirSound Pro Gaming | $79.99 | $119.99 |
+| AirSound Pro ANC | $89.99 | $139.99 |
+| AirSound Pro Max | $99.99 | $149.99 |
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## License
+
+Private — All rights reserved.
